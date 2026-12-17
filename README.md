@@ -8,6 +8,25 @@
   <img src="https://komarev.com/ghpvc/?username=JosuePacheco05&label=Visitas&color=161b22&style=flat-square" alt="Visitas al perfil"/>
 </p>
 
+## Quién soy
+
+Soy estudiante de Ingeniería Mecatrónica en el IPN (UPIIH). Lo que más me gusta es llevar un proyecto de principio a fin: modelar la pieza en SOLIDWORKS, elegir y conectar la electrónica, escribir el firmware, ajustar el control y dejarlo documentado en un reporte técnico. He trabajado con PLC Siemens S7-1200, ESP32, STM32, Raspberry Pi 5 y FPGA, casi siempre en equipo.
+
+## Mi objetivo
+
+Busco **prácticas profesionales o un primer puesto como ingeniero** en automatización industrial, sistemas embebidos o robótica. Quiero aportar desde el inicio con lo que ya sé hacer (programación de PLC, microcontroladores, control y visión) y seguir aprendiendo junto a un equipo con experiencia en planta y en producto.
+
+## Lo que puedo aportar
+
+- **Automatización:** programo PLC Siemens S7-1200 en TIA Portal (escalera y PID_Compact), pruebo la lógica en Factory I/O y hago pantallas de operador en WinCC.
+- **Sistemas embebidos:** firmware en C y C++ para ESP32 y STM32 con FreeRTOS, buses CAN e I2C y envío de datos por MQTT.
+- **Visión y robótica:** detección por color y forma con OpenCV en una Raspberry Pi 5, conectada al control de los motores.
+- **Diseño mecánico:** piezas y ensambles en SOLIDWORKS, con la certificación CSWA.
+- **Documentación:** cada proyecto lo cierro con un reporte técnico, diagramas y resultados medidos.
+- **Idiomas:** español nativo e inglés B2.
+
+Si algo te llama la atención, escríbeme: con gusto te muestro el proyecto funcionando o te comparto el reporte completo.
+
 <p align="center">
   <img src="./assets/trayectoria.svg" width="100%" alt="Trayectoria: robot futbolista con visión, control de nivel con PID en PLC, red CAN con MQTT, computadora de automóvil en FPGA, control de motor de CD"/>
 </p>
