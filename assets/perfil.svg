@@ -2489,19 +2489,19 @@
   <text x="360" y="106" class="mono ln"> 1</text><text x="390" y="106" class="mono"><tspan class="key">perfil:</tspan><tspan class="val" dx="8"></tspan></text>
   <text x="360" y="123" class="mono ln"> 2</text><text x="406" y="123" class="mono"><tspan class="key">nombre:</tspan><tspan class="val" dx="8">Josué Pacheco</tspan></text>
   <text x="360" y="140" class="mono ln"> 3</text><text x="406" y="140" class="mono"><tspan class="key">formación:</tspan><tspan class="val" dx="8">Ing. Mecatrónica, IPN UPIIH</tspan></text>
-  <text x="360" y="157" class="mono ln"> 4</text><text x="406" y="157" class="mono"><tspan class="key">enfoque:</tspan><tspan class="val" dx="8">Controls Engineering, embebidos</tspan></text>
-  <text x="360" y="174" class="mono ln"> 5</text><text x="406" y="174" class="mono"><tspan class="key">objetivo:</tspan><tspan class="val" dx="8">automatización automotriz</tspan></text>
+  <text x="360" y="157" class="mono ln"> 4</text><text x="406" y="157" class="mono"><tspan class="key">enfoque:</tspan><tspan class="val" dx="8">automatización, embebidos, robótica</tspan></text>
+  <text x="360" y="174" class="mono ln"> 5</text><text x="406" y="174" class="mono"><tspan class="key">busco:</tspan><tspan class="val" dx="8">prácticas o ingeniero jr.</tspan></text>
   <text x="360" y="191" class="mono ln"> 6</text><text x="390" y="191" class="mono"><tspan class="key"></tspan><tspan class="val" dx="8"></tspan></text>
   <text x="360" y="208" class="mono ln"> 7</text><text x="390" y="208" class="mono"><tspan class="key">stack:</tspan><tspan class="val" dx="8"></tspan></text>
-  <text x="360" y="225" class="mono ln"> 8</text><text x="406" y="225" class="mono"><tspan class="key">control:</tspan><tspan class="val" dx="8">MATLAB, PLC</tspan></text>
-  <text x="360" y="242" class="mono ln"> 9</text><text x="406" y="242" class="mono"><tspan class="key">embebidos:</tspan><tspan class="val" dx="8">ESP32, Arduino</tspan></text>
-  <text x="360" y="259" class="mono ln">10</text><text x="406" y="259" class="mono"><tspan class="key">fpga:</tspan><tspan class="val" dx="8">Spartan-7, VHDL</tspan></text>
-  <text x="360" y="276" class="mono ln">11</text><text x="406" y="276" class="mono"><tspan class="key">diseño:</tspan><tspan class="val" dx="8">SOLIDWORKS, Altium</tspan></text>
+  <text x="360" y="225" class="mono ln"> 8</text><text x="406" y="225" class="mono"><tspan class="key">control:</tspan><tspan class="val" dx="8">PLC S7-1200, MATLAB/Simulink</tspan></text>
+  <text x="360" y="242" class="mono ln"> 9</text><text x="406" y="242" class="mono"><tspan class="key">embebidos:</tspan><tspan class="val" dx="8">ESP32, STM32, Raspberry Pi 5, FPGA</tspan></text>
+  <text x="360" y="259" class="mono ln">10</text><text x="406" y="259" class="mono"><tspan class="key">código:</tspan><tspan class="val" dx="8">Python, C/C++, Java, Git</tspan></text>
+  <text x="360" y="276" class="mono ln">11</text><text x="406" y="276" class="mono"><tspan class="key">diseño:</tspan><tspan class="val" dx="8">SOLIDWORKS, CATIA, ANSYS</tspan></text>
   <text x="360" y="293" class="mono ln">12</text><text x="390" y="293" class="mono"><tspan class="key"></tspan><tspan class="val" dx="8"></tspan></text>
   <text x="360" y="310" class="mono ln">13</text><text x="390" y="310" class="mono"><tspan class="key">contacto:</tspan><tspan class="val" dx="8"></tspan></text>
   <text x="360" y="327" class="mono ln">14</text><text x="406" y="327" class="mono"><tspan class="key">github:</tspan><tspan class="val" dx="8">JosuePacheco05</tspan></text>
-  <text x="360" y="344" class="mono ln">15</text><text x="406" y="344" class="mono"><tspan class="key">linkedin:</tspan><tspan class="val" dx="8">/in/josue-emiliano-pacheco-díaz-636578187/?isSelfProfile=true</tspan></text>
-  <text x="360" y="361" class="mono ln">16</text><text x="406" y="361" class="mono"><tspan class="key">idiomas:</tspan><tspan class="val" dx="8">español, inglés B2</tspan></text>
+  <text x="360" y="344" class="mono ln">15</text><text x="406" y="344" class="mono"><tspan class="key">linkedin:</tspan><tspan class="val" dx="8">/in/josue-emiliano-pacheco-díaz-636578187</tspan></text>
+  <text x="360" y="361" class="mono ln">16</text><text x="406" y="361" class="mono"><tspan class="key">idiomas:</tspan><tspan class="val" dx="8">español, inglés B2, chino A1</tspan></text>
 
   <rect x="2" y="390" width="836" height="28" fill="#0C2914"/>
   <rect x="2" y="390" width="78" height="28" fill="#33FF66"/>

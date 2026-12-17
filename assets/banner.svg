@@ -4,8 +4,8 @@
   </style>
   <rect x="1" y="1" width="838" height="148" rx="12" fill="#07120A" stroke="#134D25" stroke-width="2"/>
   <text x="40" y="66" class="mono" style="fill:#33FF66;font-size:34px;font-weight:700;letter-spacing:-0.5px">Josué Pacheco</text>
-  <text x="40" y="98" class="mono" style="fill:#C9F7D4;font-size:13px">Controls Engineering · Sistemas embebidos · Automatización industrial</text>
-  <text x="40" y="124" class="mono" style="fill:#5FA873;font-size:12px">Ing. Mecatrónica, IPN UPIIH</text>
+  <text x="40" y="98" class="mono" style="fill:#C9F7D4;font-size:13px">Automatización · Sistemas embebidos · Robótica · Software</text>
+  <text x="40" y="124" class="mono" style="fill:#5FA873;font-size:12px">Ing. Mecatrónica · IPN UPIIH · egreso 2027</text>
   <!-- respuesta al escalón como firma -->
   <g transform="translate(640 34)">
     <line x1="0" y1="20" x2="160" y2="20" stroke="#1F6B35" stroke-dasharray="4 4"/>
