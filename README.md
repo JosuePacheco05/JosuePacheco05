@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="mailto:josue.pacheco.diaz05@gmail.com"><img src="https://img.shields.io/badge/Correo-josue.pacheco.diaz05%40gmail.com-161b22?style=flat-square&logo=gmail&logoColor=white" alt="Correo"/></a>
-  <a href="https://www.linkedin.com/in/josue-emiliano-pacheco-díaz-636578187/"><img src="https://img.shields.io/badge/LinkedIn-Josué_Pacheco-161b22?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <img src="https://komarev.com/ghpvc/?username=JosuePacheco05&label=Visitas&color=161b22&style=flat-square" alt="Visitas al perfil"/>
+  <a href="mailto:josue.pacheco.diaz05@gmail.com"><img src="https://img.shields.io/badge/Correo-josue.pacheco.diaz05%40gmail.com-1a7f37?style=flat-square&labelColor=0d1117&logo=gmail&logoColor=3fb950" alt="Correo"/></a>
+  <a href="https://www.linkedin.com/in/josue-emiliano-pacheco-díaz-636578187/"><img src="https://img.shields.io/badge/LinkedIn-Josué_Pacheco-1a7f37?style=flat-square&labelColor=0d1117&logo=linkedin&logoColor=3fb950" alt="LinkedIn"/></a>
+  <img src="https://hits.sh/github.com/JosuePacheco05.svg?label=Visitas&color=1a7f37&labelColor=0d1117&style=flat-square" alt="Visitas al perfil"/>
 </p>
 
 ## Quién soy
@@ -29,6 +29,10 @@ Si algo te llama la atención, escríbeme: con gusto te muestro el proyecto func
 
 <p align="center">
   <img src="./assets/trayectoria.svg" width="100%" alt="Trayectoria: robot futbolista con visión, control de nivel con PID en PLC, red CAN con MQTT, computadora de automóvil en FPGA, control de motor de CD"/>
+</p>
+
+<p align="center">
+  <img src="./assets/actividad.svg" width="100%" alt="Calendario de contribuciones del último año"/>
 </p>
 
 <p align="center">
