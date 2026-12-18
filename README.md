@@ -27,6 +27,21 @@ Busco **prácticas profesionales o un primer puesto como ingeniero** en automati
 
 Si algo te llama la atención, escríbeme: con gusto te muestro el proyecto funcionando o te comparto el reporte completo.
 
+## Proyectos principales
+
+| Proyecto | Qué hice | Tecnologías |
+|---|---|---|
+| [**STRIKER-15**](https://github.com/JosuePacheco05/striker-15-) | Robot futbolista que ve la pelota con una cámara y decide hacia dónde moverse | Raspberry Pi 5, OpenCV, Python |
+| [**Control de nivel con PID**](https://github.com/JosuePacheco05/control-nivel-pid) | Llenado de un tanque con lazo PID y pantalla de operador | PLC S7-1200, TIA Portal, WinCC, Factory I/O |
+| [**Clasificación en banda**](https://github.com/JosuePacheco05/clasificacion-banda-vision) | Banda transportadora que separa piezas por color y forma: las 17 piezas clasificadas, todas correctas | OpenCV, Python, ESP32 |
+| [**Red CAN con MQTT**](https://github.com/JosuePacheco05/red-can-MQTT) | Tres nodos en bus CAN y un gateway que manda los datos a un tablero en la nube | ESP32, CAN, MQTT, ThingsBoard |
+| [**Motor CD con PID**](https://github.com/JosuePacheco05/control-motor-cd-encoder) | Identificación del motor y control de velocidad con encoder | MATLAB, Arduino |
+| [**Analizador de espectro**](https://github.com/JosuePacheco05/Analizador-aspectro) | Audio en 8 bandas en tiempo real sobre una matriz LED | ESP32, I2S, filtros digitales |
+
+<p align="center">
+  <img src="./assets/proyectos.svg" width="100%" alt="Proyectos destacados: STRIKER-15, control de nivel con PID, banda transportadora, red CAN IoT, analizador de espectro y Sistema Solar 3D"/>
+</p>
+
 <p align="center">
   <img src="./assets/trayectoria.svg" width="100%" alt="Trayectoria: robot futbolista con visión, control de nivel con PID en PLC, red CAN con MQTT, computadora de automóvil en FPGA, control de motor de CD"/>
 </p>
@@ -43,10 +58,6 @@ Si algo te llama la atención, escríbeme: con gusto te muestro el proyecto func
   <img src="./assets/lenguajes.svg" width="100%" alt="Líneas de código escritas por lenguaje: Python, JavaScript, VHDL, C y C++, Java y MATLAB"/>
 </p>
 
-<p align="center">
-  <img src="./assets/proyectos.svg" width="100%" alt="Proyectos destacados: STRIKER-15, control de nivel con PID, banda transportadora, red CAN IoT, analizador de espectro y Sistema Solar 3D"/>
-</p>
-
-**Repositorios publicados:** [striker-15](https://github.com/JosuePacheco05/striker-15-) · [sistema-solar-3d](https://github.com/JosuePacheco05/sistema-solar-3d) · [minisumo FERRAS](https://github.com/JosuePacheco05/Minizumo-autonomo-) · [analizador de espectro](https://github.com/JosuePacheco05/Analizador-aspectro) · [red CAN](https://github.com/JosuePacheco05/red-can-MQTT) · [tanque PID](https://github.com/JosuePacheco05/control-nivel-pid) · [clasificación en banda](https://github.com/JosuePacheco05/clasificacion-banda-vision) · [motor CD con PID](https://github.com/JosuePacheco05/control-motor-cd-encoder) · [FPGA en VHDL](https://github.com/JosuePacheco05/fpga-vhdl) · sensores: [altímetro BMP180](https://github.com/JosuePacheco05/altimetro-pisos-bmp180), [brújula](https://github.com/JosuePacheco05/brujula-digital-lsm303), [GPS](https://github.com/JosuePacheco05/gps-neo6m-mapa), [giroscopio](https://github.com/JosuePacheco05/giroscopio-mpu6050), [inclinómetro](https://github.com/JosuePacheco05/inclinometro-mpu6050) · [sensores y acondicionamiento: 6 prácticas](https://github.com/JosuePacheco05/sensores-acondicionamiento) · los demás proyectos los estoy subiendo uno por uno.
+**Más repositorios:** [sistema-solar-3d](https://github.com/JosuePacheco05/sistema-solar-3d) · [minisumo FERRAS](https://github.com/JosuePacheco05/Minizumo-autonomo-) · [FPGA en VHDL: 7 prácticas](https://github.com/JosuePacheco05/fpga-vhdl) · [sensores y acondicionamiento: 6 prácticas](https://github.com/JosuePacheco05/sensores-acondicionamiento) · sensores: [altímetro BMP180](https://github.com/JosuePacheco05/altimetro-pisos-bmp180), [brújula](https://github.com/JosuePacheco05/brujula-digital-lsm303), [GPS](https://github.com/JosuePacheco05/gps-neo6m-mapa), [giroscopio](https://github.com/JosuePacheco05/giroscopio-mpu6050), [inclinómetro](https://github.com/JosuePacheco05/inclinometro-mpu6050).
 
 **Certificaciones:** CSWA (SOLIDWORKS) · MATLAB y Simulink Onramp · Diseño básico de PCB (Altium) · Data & Cybersecurity (BBVA) · Python e Introducción a la Ciencia de Datos (Santander) · GenAI in Data Analytics (Meta) · Claude 101 (Anthropic)
