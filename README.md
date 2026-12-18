@@ -47,6 +47,6 @@ Si algo te llama la atención, escríbeme: con gusto te muestro el proyecto func
   <img src="./assets/proyectos.svg" width="100%" alt="Proyectos destacados: STRIKER-15, control de nivel con PID, banda transportadora, red CAN IoT, analizador de espectro y Sistema Solar 3D"/>
 </p>
 
-**Repositorios publicados:** [striker-15](https://github.com/JosuePacheco05/striker-15-) · [sistema-solar-3d](https://github.com/JosuePacheco05/sistema-solar-3d) · [minisumo FERRAS](https://github.com/JosuePacheco05/Minizumo-autonomo-) · los demás proyectos los estoy subiendo uno por uno.
+**Repositorios publicados:** [striker-15](https://github.com/JosuePacheco05/striker-15-) · [sistema-solar-3d](https://github.com/JosuePacheco05/sistema-solar-3d) · [minisumo FERRAS](https://github.com/JosuePacheco05/Minizumo-autonomo-) · [analizador de espectro](https://github.com/JosuePacheco05/Analizador-aspectro) · los demás proyectos los estoy subiendo uno por uno.
 
 **Certificaciones:** CSWA (SOLIDWORKS) · MATLAB y Simulink Onramp · Diseño básico de PCB (Altium) · Data & Cybersecurity (BBVA) · Python e Introducción a la Ciencia de Datos (Santander) · GenAI in Data Analytics (Meta) · Claude 101 (Anthropic)
