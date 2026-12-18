@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="mailto:josue.pacheco.diaz05@gmail.com"><img src="https://img.shields.io/badge/Correo-josue.pacheco.diaz05%40gmail.com-1a7f37?style=flat-square&labelColor=0d1117&logo=gmail&logoColor=3fb950" alt="Correo"/></a>
-  <a href="https://www.linkedin.com/in/josue-emiliano-pacheco-díaz-636578187/"><img src="https://img.shields.io/badge/LinkedIn-Josué_Pacheco-1a7f37?style=flat-square&labelColor=0d1117&logo=linkedin&logoColor=3fb950" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/josuepacheco05/"><img src="https://img.shields.io/badge/LinkedIn-Josué_Pacheco-1a7f37?style=flat-square&labelColor=0d1117&logo=linkedin&logoColor=3fb950" alt="LinkedIn"/></a>
   <img src="https://hits.sh/github.com/JosuePacheco05.svg?label=Visitas&color=1a7f37&labelColor=0d1117&style=flat-square" alt="Visitas al perfil"/>
 </p>
 
